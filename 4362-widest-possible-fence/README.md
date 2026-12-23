@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/widest-possible-fence">Widest Possible Fence</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>You are given an integer array <code>planks</code>, where <code>planks[i]</code> represents the height of the <code>i<sup>th</sup></code> wooden plank. Each plank has a width of 1 unit.</p>
+<h2><a href="https://leetcode.com/problems/widest-possible-fence">Widest Possible Fence</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p>You are given an integer array <code>planks</code>, where <code>planks[i]</code> represents the height of the <code>i<sup>th</sup></code> wooden plank. Each plank has a width of 1 unit.</p>
 
 <p>You want to build a fence consisting of planks that all have the <strong>same</strong> height.</p>
 
